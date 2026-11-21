@@ -4,9 +4,11 @@
 	import { SectionList, SectionListItem } from '@lilydesignsystem/svelte-headless';
 	import { ui } from '#lib/i18n.js';
 	import { HERO } from '#lib/hero.js';
+	import { tilesFor } from '#lib/tiles.js';
 
 	let { data } = $props();
 	const t = $derived(ui(page.params.locale));
+	const tiles = $derived(tilesFor(page.params.locale));
 	const subheadline = $derived(HERO[page.params.locale]?.tagline ?? HERO['en-001'].tagline);
 </script>
 
@@ -20,12 +22,25 @@
 		<h1>{data.title}</h1>
 		<p class="book-hero-subheadline">{subheadline}</p>
 		<p class="book-hero-summary">{data.summary}</p>
+		<p class="book-hero-contents">
+			<a href={resolve(`${page.params.locale}/contents/`)}>{t.navContents}</a>
+		</p>
 		<p class="book-hero-translations">
 			{HERO[page.params.locale]?.translations ?? HERO['en-001'].translations}{#each data.translations as locale, i (locale.code)}{i ? ', ' : ''}<a
 					href="/{locale.code}/">{locale.label}</a
 				>{/each}
 		</p>
 	</header>
+
+	<ul class="page-tiles">
+		{#each tiles as tile, i (i)}
+			<li class="page-tile">
+				<h2>{tile.title}</h2>
+				<p>{tile.text}</p>
+				<p class="page-tile-link"><a href={resolve(data.tileHrefs[i].slice(1))}>{tile.link}</a></p>
+			</li>
+		{/each}
+	</ul>
 
 	{#if data.startHere.length}
 		<section class="start-here" aria-labelledby="start-here">
@@ -52,6 +67,10 @@
 		margin: 0 0 1rem;
 		font-size: 1.3em;
 		font-weight: 600;
+	}
+	.book-hero-contents {
+		margin: 0 0 0.5rem;
+		font-size: 0.9em;
 	}
 	.book-hero-translations {
 		margin: 0;

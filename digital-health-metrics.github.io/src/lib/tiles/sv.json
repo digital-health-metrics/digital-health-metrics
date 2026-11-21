@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Se om människor kommer tillbaka",
+  "text": "Se om patienter och vårdpersonal fortsätter använda din app eller tjänst efter de första veckorna.",
+  "link": "Läs om återkomst"
+ },
+ {
+  "title": "Minska uteblivna besök",
+  "text": "Mät hur ofta bokade besök inte genomförs, så att du frigör mottagningstid.",
+  "link": "Läs om uteblivna besök"
+ },
+ {
+  "title": "Upptäck onödiga återinläggningar",
+  "text": "Följ patienter som läggs in igen strax efter utskrivning för att hitta luckor i uppföljningen.",
+  "link": "Läs om återinläggningar"
+ },
+ {
+  "title": "Kontrollera att behandlingen följs",
+  "text": "Ta reda på hur regelbundet patienter tar sina läkemedel som ordinerat.",
+  "link": "Läs om följsamhet"
+ },
+ {
+  "title": "Bedöm hur lätt det är att använda",
+  "text": "Poängsätt verktygets användbarhet med ett kort standardformulär som vem som helst kan genomföra.",
+  "link": "Läs om användbarhet"
+ },
+ {
+  "title": "Visa att det är värt pengarna",
+  "text": "Väg kostnaden för en digital tjänst mot nyttan den ger, i pengar och i hälsa.",
+  "link": "Läs om avkastning"
+ }
+]

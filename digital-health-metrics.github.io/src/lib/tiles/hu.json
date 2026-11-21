@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Tudja meg, visszatérnek-e az emberek",
+  "text": "Nézze meg, hogy a betegek és az egészségügyi dolgozók az első hetek után is használják-e az alkalmazását vagy szolgáltatását.",
+  "link": "Olvasson a megtartásról"
+ },
+ {
+  "title": "Csökkentse az elmaradt vizitek számát",
+  "text": "Mérje meg, milyen gyakran maradnak el a lefoglalt időpontok, és szabadítson fel rendelési időt.",
+  "link": "Olvasson az elmaradásokról"
+ },
+ {
+  "title": "Fedezze fel a megelőzhető visszatéréseket",
+  "text": "Kövesse a kórházi elbocsátás után hamar visszakerülő betegeket, hogy megtalálja az utógondozás hiányosságait.",
+  "link": "Olvasson az újrafelvételekről"
+ },
+ {
+  "title": "Ellenőrizze, hogy követik-e a kezelést",
+  "text": "Derítse ki, mennyire következetesen szedik a betegek az előírt gyógyszereket.",
+  "link": "Olvasson a terápiahűségről"
+ },
+ {
+  "title": "Ítélje meg, mennyire könnyű használni",
+  "text": "Értékelje eszköze használhatóságát egy rövid, szabványos kérdőívvel, amelyet bárki felvehet.",
+  "link": "Olvasson a használhatóságról"
+ },
+ {
+  "title": "Mutassa meg, hogy megéri",
+  "text": "Mérje össze a digitális szolgáltatás költségét a hasznával, pénzben és egészségben.",
+  "link": "Olvasson a megtérülésről"
+ }
+]

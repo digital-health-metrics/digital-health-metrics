@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Faic an till daoine",
+  "text": "Faic am bi euslaintich is luchd-obrach slàinte a’ cleachdadh an aplacaid no an t-seirbheis agad as dèidh nan ciad seachdainean.",
+  "link": "Leugh mu ghleidheadh luchd-cleachdaidh"
+ },
+ {
+  "title": "Lùghdaich coinneamhan a chaidh air chall",
+  "text": "Tomhais dè cho tric ’s nach tèid air cuairtean a chaidh a chlàradh, gus ùine a shaoradh sa chlionaig.",
+  "link": "Leugh mu dhìth frithealaidh"
+ },
+ {
+  "title": "Lorg tilleadh gun fheum dhan ospadal",
+  "text": "Lean euslaintich a thèid a ghabhail a-steach a-rithist goirid as dèidh cur às, gus beàrnan ann an cùram leantainneach a lorg.",
+  "link": "Leugh mu ath-ghabhail a-steach"
+ },
+ {
+  "title": "Dèan cinnteach gu bheil leigheas air a leantainn",
+  "text": "Faigh a-mach dè cho cunbhalach ’s a bheir euslaintich an cuid cungaidhean mar a chaidh òrdachadh.",
+  "link": "Leugh mu leantainn leigheis"
+ },
+ {
+  "title": "Meas dè cho furasta ’s a tha e a chleachdadh",
+  "text": "Thoir sgòr do chleachdadh an inneil agad le ceisteachan gnàthach goirid as urrainn do dhuine sam bith a ruith.",
+  "link": "Leugh mu fhurasta-cleachdaidh"
+ },
+ {
+  "title": "Seall gu bheil e a’ call a’ chosgais",
+  "text": "Cuir cosgais seirbheis dhidseatach an coimeas ris na buannachdan a bheir i, ann an airgead is ann an slàinte.",
+  "link": "Leugh mu thilleadh air tasgadh"
+ }
+]

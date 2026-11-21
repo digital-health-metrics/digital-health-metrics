@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Biết người dùng có quay lại không",
+  "text": "Xem bệnh nhân và nhân viên y tế có tiếp tục dùng ứng dụng hay dịch vụ của bạn sau vài tuần đầu hay không.",
+  "link": "Đọc về giữ chân người dùng"
+ },
+ {
+  "title": "Giảm số lịch hẹn bị bỏ lỡ",
+  "text": "Đo xem các lượt khám đã đặt thường không được đến bao nhiêu để giải phóng thời gian cho phòng khám.",
+  "link": "Đọc về bỏ hẹn"
+ },
+ {
+  "title": "Phát hiện các ca nhập viện lại có thể tránh",
+  "text": "Theo dõi bệnh nhân nhập viện lại ngay sau khi xuất viện để tìm chỗ hổng trong chăm sóc tiếp theo.",
+  "link": "Đọc về nhập viện lại"
+ },
+ {
+  "title": "Kiểm tra việc điều trị có được tuân thủ",
+  "text": "Tìm hiểu bệnh nhân uống thuốc đúng chỉ định đều đặn đến mức nào.",
+  "link": "Đọc về tuân thủ điều trị"
+ },
+ {
+  "title": "Đánh giá mức độ dễ sử dụng",
+  "text": "Chấm điểm tính dễ dùng của công cụ bằng một bảng hỏi chuẩn ngắn mà ai cũng thực hiện được.",
+  "link": "Đọc về tính dễ sử dụng"
+ },
+ {
+  "title": "Chứng minh xứng đáng đồng tiền",
+  "text": "Cân nhắc chi phí của dịch vụ số so với lợi ích mang lại, cả về tiền bạc lẫn sức khỏe.",
+  "link": "Đọc về lợi tức đầu tư"
+ }
+]

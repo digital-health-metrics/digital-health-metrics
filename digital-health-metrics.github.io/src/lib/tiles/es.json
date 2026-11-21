@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Saber si la gente vuelve",
+  "text": "Comprueba si pacientes y profesionales siguen usando tu app o servicio pasadas las primeras semanas.",
+  "link": "Leer sobre retención"
+ },
+ {
+  "title": "Reducir las citas perdidas",
+  "text": "Mide con qué frecuencia no se acude a las citas reservadas y libera tiempo de consulta.",
+  "link": "Leer sobre ausencias"
+ },
+ {
+  "title": "Detectar reingresos evitables",
+  "text": "Sigue a los pacientes que vuelven al hospital poco después del alta para descubrir fallos en el seguimiento.",
+  "link": "Leer sobre reingresos"
+ },
+ {
+  "title": "Comprobar que se sigue el tratamiento",
+  "text": "Descubre con qué constancia los pacientes toman sus medicamentos según lo prescrito.",
+  "link": "Leer sobre adherencia"
+ },
+ {
+  "title": "Valorar lo fácil que es de usar",
+  "text": "Puntúa la usabilidad de tu herramienta con un cuestionario breve y estándar que cualquiera puede aplicar.",
+  "link": "Leer sobre usabilidad"
+ },
+ {
+  "title": "Demostrar que merece la pena",
+  "text": "Compara lo que cuesta un servicio digital con los beneficios que aporta, en dinero y en salud.",
+  "link": "Leer sobre retorno de la inversión"
+ }
+]

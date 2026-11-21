@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Fiafraigh an dtagann daoine ar ais",
+  "text": "Féach an leanann othair agus cliniceoirí ag úsáid d'aip nó do sheirbhís tar éis na chéad seachtainí.",
+  "link": "Léigh faoi choinneáil úsáideoirí"
+ },
+ {
+  "title": "Laghdaigh coinnithe caillte",
+  "text": "Tomhais cé chomh minic nach dtagtar chuig cuairteanna a bhí curtha in áirithe, chun am clinice a shaoradh.",
+  "link": "Léigh faoi gan freastal"
+ },
+ {
+  "title": "Aimsigh athfhilleadh seachanta ar an ospidéal",
+  "text": "Lean othair a ghlactar isteach arís go luath tar éis scaoileadh amach, chun bearnaí san chúram leantach a aimsiú.",
+  "link": "Léigh faoi athghlacadh"
+ },
+ {
+  "title": "Seiceáil go leantar an chóireáil",
+  "text": "Faigh amach cé chomh seasmhach agus a ghlacann othair a gcuid cógas mar a ordaíodh.",
+  "link": "Léigh faoi leanúint na cóireála"
+ },
+ {
+  "title": "Breithnigh cé chomh héasca is atá sé le húsáid",
+  "text": "Scóráil inúsáidteacht d'uirlis le ceistneoir caighdeánach gearr ar féidir le duine ar bith a reáchtáil.",
+  "link": "Léigh faoi inúsáidteacht"
+ },
+ {
+  "title": "Taispeáin go bhfuil luach an airgid ann",
+  "text": "Meáigh costas seirbhíse digití in aghaidh na dtairbhí a thugann sí, in airgead agus i sláinte.",
+  "link": "Léigh faoi thabhairt ar ais ar infheistíocht"
+ }
+]

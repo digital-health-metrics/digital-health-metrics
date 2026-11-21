@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Se om folk kommer igen",
+  "text": "Se om patienter og sundhedspersonale bliver ved med at bruge din app eller tjeneste efter de første uger.",
+  "link": "Læs om fastholdelse"
+ },
+ {
+  "title": "Færre udeblevne aftaler",
+  "text": "Mål hvor ofte bookede besøg ikke bliver mødt, så du kan frigøre tid i klinikken.",
+  "link": "Læs om udeblivelser"
+ },
+ {
+  "title": "Opdag undgåelige genindlæggelser",
+  "text": "Følg patienter, der genindlægges kort efter udskrivning, så du finder huller i opfølgningen.",
+  "link": "Læs om genindlæggelser"
+ },
+ {
+  "title": "Tjek at behandlingen følges",
+  "text": "Find ud af, hvor konsekvent patienter tager deres medicin som ordineret.",
+  "link": "Læs om medicinefterlevelse"
+ },
+ {
+  "title": "Vurder hvor nemt det er at bruge",
+  "text": "Giv dit værktøj en score for brugervenlighed med et kort standardspørgeskema, som alle kan bruge.",
+  "link": "Læs om brugervenlighed"
+ },
+ {
+  "title": "Vis at det er pengene værd",
+  "text": "Afvej hvad en digital tjeneste koster mod de fordele, den giver, i penge og i sundhed.",
+  "link": "Læs om afkast"
+ }
+]

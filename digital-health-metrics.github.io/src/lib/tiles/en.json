@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Know if people keep coming back",
+  "text": "See whether patients and clinicians stay with your app or service after the first few weeks.",
+  "link": "Read about retention"
+ },
+ {
+  "title": "Cut missed appointments",
+  "text": "Measure how often booked visits go unattended, so you can free up clinic time.",
+  "link": "Read about no-shows"
+ },
+ {
+  "title": "Catch avoidable returns to hospital",
+  "text": "Track patients who are readmitted soon after discharge to spot gaps in follow-up care.",
+  "link": "Read about readmissions"
+ },
+ {
+  "title": "Check that treatment is followed",
+  "text": "Find out how consistently patients take their medicines as prescribed.",
+  "link": "Read about adherence"
+ },
+ {
+  "title": "Judge how easy it is to use",
+  "text": "Score your tool's usability with a short, standard questionnaire anyone can run.",
+  "link": "Read about usability"
+ },
+ {
+  "title": "Show the value for money",
+  "text": "Weigh what a digital service costs against the benefits it brings, in money and in health.",
+  "link": "Read about return on investment"
+ }
+]

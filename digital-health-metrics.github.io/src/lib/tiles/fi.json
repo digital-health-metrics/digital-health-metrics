@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Tiedä, palaavatko ihmiset",
+  "text": "Näe, jatkavatko potilaat ja hoitajat sovelluksesi tai palvelusi käyttöä ensimmäisten viikkojen jälkeen.",
+  "link": "Lue sitoutumisesta"
+ },
+ {
+  "title": "Vähennä käyttämättömiä aikoja",
+  "text": "Mittaa, kuinka usein varatut vastaanottoajat jäävät käyttämättä, ja vapauta aikaa vastaanotolle.",
+  "link": "Lue poisjäänneistä"
+ },
+ {
+  "title": "Havaitse vältettävät uudet sairaalajaksot",
+  "text": "Seuraa potilaita, jotka palaavat sairaalaan pian kotiutuksen jälkeen, ja löydä jatkohoidon aukot.",
+  "link": "Lue uusintaotoista"
+ },
+ {
+  "title": "Varmista, että hoitoa noudatetaan",
+  "text": "Selvitä, kuinka johdonmukaisesti potilaat ottavat lääkkeensä määräysten mukaan.",
+  "link": "Lue hoitomyöntyvyydestä"
+ },
+ {
+  "title": "Arvioi, kuinka helppo käyttää",
+  "text": "Pisteytä työkalusi käytettävyys lyhyellä vakiolomakkeella, jonka kuka tahansa voi tehdä.",
+  "link": "Lue käytettävyydestä"
+ },
+ {
+  "title": "Osoita vastine rahalle",
+  "text": "Punnitse digitaalisen palvelun kustannuksia sen tuomiin hyötyihin, rahassa ja terveydessä.",
+  "link": "Lue sijoitetun pääoman tuotosta"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Saznajte vraćaju li se ljudi",
+  "text": "Provjerite koriste li pacijenti i zdravstveni djelatnici vašu aplikaciju ili uslugu i nakon prvih tjedana.",
+  "link": "Pročitajte o zadržavanju"
+ },
+ {
+  "title": "Smanjite propuštene termine",
+  "text": "Izmjerite koliko često zakazani pregledi nisu ostvareni i oslobodite vrijeme u ordinaciji.",
+  "link": "Pročitajte o neodlascima"
+ },
+ {
+  "title": "Uočite izbježive povratke u bolnicu",
+  "text": "Pratite pacijente koji se ubrzo nakon otpusta ponovno primaju kako biste pronašli propuste u daljnjoj skrbi.",
+  "link": "Pročitajte o ponovnim prijemima"
+ },
+ {
+  "title": "Provjerite slijedi li se liječenje",
+  "text": "Saznajte koliko dosljedno pacijenti uzimaju lijekove kako je propisano.",
+  "link": "Pročitajte o pridržavanju terapije"
+ },
+ {
+  "title": "Procijenite koliko je jednostavno za korištenje",
+  "text": "Ocijenite upotrebljivost svog alata kratkim standardnim upitnikom koji može provesti svatko.",
+  "link": "Pročitajte o upotrebljivosti"
+ },
+ {
+  "title": "Pokažite da se isplati",
+  "text": "Usporedite trošak digitalne usluge s koristima koje donosi, u novcu i u zdravlju.",
+  "link": "Pročitajte o povratu ulaganja"
+ }
+]

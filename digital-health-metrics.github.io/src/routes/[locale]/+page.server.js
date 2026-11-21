@@ -2,6 +2,7 @@ import { render } from '#lib/markdown.js';
 import { book, localizeHtml, readmeSource } from '#lib/server/book.js';
 import { routableLocales } from '#lib/server/content.js';
 import { localeLabel } from '#lib/locales.js';
+import { TILE_TOPICS } from '#lib/tiles.js';
 
 // Every other route under [locale]/ (contents, topics, topics/[slug],
 // search) declares the same entries() pattern over routableLocales().
@@ -57,8 +58,13 @@ export function load({ params }) {
 		.sort((a, b) => a.localeCompare(b))
 		.map((code) => ({ code, label: localeLabel(code) }));
 
+	const tileHrefs = TILE_TOPICS.map(
+		(slug) => order.find((e) => e.canonicalSlug === slug)?.href ?? `/en-001/topics/${slug}/`
+	);
+
 	return {
 		title,
+		tileHrefs,
 		translations,
 		summary,
 		html,

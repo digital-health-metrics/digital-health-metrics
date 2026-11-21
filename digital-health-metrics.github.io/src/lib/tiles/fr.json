@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Savoir si les gens reviennent",
+  "text": "Voyez si patients et soignants continuent d'utiliser votre application ou service après les premières semaines.",
+  "link": "Lire sur la rétention"
+ },
+ {
+  "title": "Réduire les rendez-vous manqués",
+  "text": "Mesurez la fréquence des consultations non honorées pour libérer du temps de clinique.",
+  "link": "Lire sur les absences"
+ },
+ {
+  "title": "Repérer les retours évitables à l'hôpital",
+  "text": "Suivez les patients réadmis peu après leur sortie pour déceler les failles du suivi.",
+  "link": "Lire sur les réhospitalisations"
+ },
+ {
+  "title": "Vérifier que le traitement est suivi",
+  "text": "Découvrez avec quelle régularité les patients prennent leurs médicaments comme prescrit.",
+  "link": "Lire sur l'observance"
+ },
+ {
+  "title": "Juger la facilité d'utilisation",
+  "text": "Évaluez l'utilisabilité de votre outil avec un court questionnaire standard que chacun peut mener.",
+  "link": "Lire sur l'utilisabilité"
+ },
+ {
+  "title": "Démontrer le rapport qualité-prix",
+  "text": "Comparez le coût d'un service numérique aux bénéfices qu'il apporte, en argent et en santé.",
+  "link": "Lire sur le retour sur investissement"
+ }
+]

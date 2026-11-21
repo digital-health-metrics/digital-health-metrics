@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Capire se le persone tornano",
+  "text": "Verifica se pazienti e operatori continuano a usare la tua app o il tuo servizio dopo le prime settimane.",
+  "link": "Leggi sulla fidelizzazione"
+ },
+ {
+  "title": "Ridurre gli appuntamenti saltati",
+  "text": "Misura quanto spesso le visite prenotate non vengono onorate e libera tempo in ambulatorio.",
+  "link": "Leggi sulle mancate presentazioni"
+ },
+ {
+  "title": "Individuare i ricoveri evitabili",
+  "text": "Segui i pazienti riammessi poco dopo la dimissione per scoprire lacune nell'assistenza successiva.",
+  "link": "Leggi sulle riammissioni"
+ },
+ {
+  "title": "Verificare che la cura sia seguita",
+  "text": "Scopri con quanta costanza i pazienti prendono i farmaci come prescritto.",
+  "link": "Leggi sull'aderenza"
+ },
+ {
+  "title": "Valutare la facilità d'uso",
+  "text": "Misura l'usabilità del tuo strumento con un breve questionario standard che chiunque può somministrare.",
+  "link": "Leggi sull'usabilità"
+ },
+ {
+  "title": "Mostrare che ne vale la pena",
+  "text": "Confronta il costo di un servizio digitale con i benefici che porta, in denaro e in salute.",
+  "link": "Leggi sul ritorno sull'investimento"
+ }
+]

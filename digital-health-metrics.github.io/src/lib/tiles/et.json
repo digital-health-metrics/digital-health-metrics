@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Tea, kas inimesed naasevad",
+  "text": "Vaata, kas patsiendid ja spetsialistid kasutavad su rakendust või teenust ka esimeste nädalate järel.",
+  "link": "Loe kasutajate säilimisest"
+ },
+ {
+  "title": "Vähenda tulemata jäänud visiite",
+  "text": "Mõõda, kui tihti broneeritud visiidid jäävad pidamata, ja vabasta vastuvõtuaega.",
+  "link": "Loe mittetulemistest"
+ },
+ {
+  "title": "Märka välditavaid haiglasse naasmisi",
+  "text": "Jälgi patsiente, kes võetakse varsti pärast väljakirjutamist uuesti haiglasse, ja leia jätkuravi lüngad.",
+  "link": "Loe taassissetulekutest"
+ },
+ {
+  "title": "Kontrolli, kas ravi järgitakse",
+  "text": "Uuri, kui järjekindlalt patsiendid võtavad ravimeid ettekirjutuse kohaselt.",
+  "link": "Loe ravisoostumusest"
+ },
+ {
+  "title": "Hinda, kui lihtne on kasutada",
+  "text": "Hinda oma tööriista kasutatavust lühikese standardküsimustikuga, mida igaüks saab läbi viia.",
+  "link": "Loe kasutatavusest"
+ },
+ {
+  "title": "Näita, et see tasub ära",
+  "text": "Kaalu digiteenuse maksumust selle toodud kasuga, nii rahas kui tervises.",
+  "link": "Loe investeeringutasuvusest"
+ }
+]

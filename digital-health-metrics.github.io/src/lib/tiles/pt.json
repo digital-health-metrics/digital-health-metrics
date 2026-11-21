@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Saber se as pessoas voltam",
+  "text": "Veja se pacientes e profissionais continuam a usar a sua aplicação ou serviço depois das primeiras semanas.",
+  "link": "Ler sobre retenção"
+ },
+ {
+  "title": "Reduzir as faltas às consultas",
+  "text": "Meça com que frequência as consultas marcadas não são cumpridas e liberte tempo na clínica.",
+  "link": "Ler sobre faltas"
+ },
+ {
+  "title": "Detetar regressos evitáveis ao hospital",
+  "text": "Acompanhe os doentes readmitidos pouco depois da alta para encontrar falhas no seguimento.",
+  "link": "Ler sobre readmissões"
+ },
+ {
+  "title": "Confirmar que o tratamento é seguido",
+  "text": "Descubra com que regularidade os doentes tomam os medicamentos como prescrito.",
+  "link": "Ler sobre adesão"
+ },
+ {
+  "title": "Avaliar a facilidade de utilização",
+  "text": "Pontue a usabilidade da sua ferramenta com um questionário curto e padrão que qualquer pessoa pode aplicar.",
+  "link": "Ler sobre usabilidade"
+ },
+ {
+  "title": "Mostrar que vale o investimento",
+  "text": "Compare o custo de um serviço digital com os benefícios que traz, em dinheiro e em saúde.",
+  "link": "Ler sobre retorno do investimento"
+ }
+]

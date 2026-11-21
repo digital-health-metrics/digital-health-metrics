@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Zjistěte, zda se lidé vracejí",
+  "text": "Podívejte se, zda pacienti a zdravotníci používají vaši aplikaci či službu i po prvních týdnech.",
+  "link": "Číst o udržení uživatelů"
+ },
+ {
+  "title": "Snižte počet zmeškaných návštěv",
+  "text": "Změřte, jak často objednané návštěvy nedorazí, a uvolněte čas v ordinaci.",
+  "link": "Číst o nedostavení se"
+ },
+ {
+  "title": "Odhalte zbytečné návraty do nemocnice",
+  "text": "Sledujte pacienty, kteří se brzy po propuštění vracejí, a najděte mezery v následné péči.",
+  "link": "Číst o opakovaných hospitalizacích"
+ },
+ {
+  "title": "Ověřte, zda se léčba dodržuje",
+  "text": "Zjistěte, jak důsledně pacienti užívají léky podle předpisu.",
+  "link": "Číst o adherenci"
+ },
+ {
+  "title": "Posuďte, jak snadno se to používá",
+  "text": "Ohodnoťte použitelnost svého nástroje krátkým standardním dotazníkem, který zvládne kdokoli.",
+  "link": "Číst o použitelnosti"
+ },
+ {
+  "title": "Prokažte, že to stojí za peníze",
+  "text": "Porovnejte náklady digitální služby s přínosy, které přináší, v penězích i ve zdraví.",
+  "link": "Číst o návratnosti investice"
+ }
+]
