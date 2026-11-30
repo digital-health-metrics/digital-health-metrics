@@ -5,7 +5,7 @@ description: Maintain this repository — add or edit a topic under locales/<loc
 
 # Maintaining digital-health-metrics
 
-Topics live under `locales/<code>/topics/<slug>/` (English locales), one directory per topic, across 65 locales:
+Topics live under `locales/<code>/topics/<slug>/` (English locales), one directory per topic, across 132 locale directories:
 `en-gb-oxendict` (hand-authored canonical source), `en-001`/`en-gb`/`en-us` (mechanically derived
 from it by `tools/localize.py` — never hand-edited), and the other locales, hand-translated or
 (for country variants such as `es-es`) copied or adapted from a sibling. The list is in `spec/index.md` §4.
@@ -81,3 +81,30 @@ Run `bin/test` from the repository root. It checks, for every locale and every t
 every peer id belongs to a canonical topic (the canonical topic list is in `bin/test`); and that `en-001`,
 `en-gb`, and `en-us` are exactly what `tools/localize.py` would currently produce from
 `en-gb-oxendict`. A clean run prints `All checks passed.`
+
+## Repo tooling and guidance (added 2026-11)
+
+Canonical agent guidance is `AGENTS.md` plus `AGENTS/{topics,locales,site,dependencies,testing}.md`; specs under `spec/`
+(`index.md`, locales, search, contents, `lily-design-system-svelte-with-picker-bar`, licenses, `frameworks-for-measuring-success.md`)
+are the source of truth. The README currently lists 31 topics in eight categories (Patient engagement and access; Digital care
+operations and safety; Clinical outcomes and quality; Marketing and growth economics; Digital health equity; Technical and
+operational infrastructure; Financial and economic value; Evaluation frameworks).
+
+```sh
+bin/test                              # structure gate; expect "All checks passed."
+python3 tools/localize.py             # regenerate en-001, en-gb, en-us from en-gb-oxendict
+python3 tools/verify_locales.py [--strict] [--quiet]   # locale completeness and fidelity (errors exit 1; warnings need a human look)
+python3 tools/build_locale_sitemaps.py [--check]       # locales/<locale>/sitemap.xml; generated, never hand-edit
+python3 tools/gen_sitemap.py          # sitemap index with hreflang alternates
+bin/publish [--dry-run]               # subtree-split digital-health-metrics.github.io/ to the site repo (SITE_REMOTE overrides)
+cd digital-health-metrics.github.io
+pnpm run sync                         # vendor locales/ into content/, llms files, Lily theme CSS (also sync:content, sync:llms, sync:lily)
+pnpm run check                        # svelte-check; expect 0 errors
+pnpm run build                        # prerender + search index + sitemaps
+```
+
+- Definition of done (AGENTS.md): `bin/test` passes; if `locales/` changed, `sync:content`, `check` and `build` pass; specs and README updated; do not push or publish unless asked.
+- Never edit `digital-health-metrics.github.io/content/` (vendored copy). Keep TypeScript on 6.x (7.x breaks the SvelteKit build); see `AGENTS/dependencies.md`.
+- Country variants copy their `-001` sibling (`es-es`, `ar-eg`, `hi-in`, `pt-pt`, `ru-ru`, `fr-fr`, `cy-gb`); `de-001` is the reverse, a copy of `de-de`.
+- Translations are AI-assisted and pending native review; do not invent citations, statistics, or studies, and date any quoted figure.
+- The checkout may be on a non-main branch from another session; check `git branch` first.
