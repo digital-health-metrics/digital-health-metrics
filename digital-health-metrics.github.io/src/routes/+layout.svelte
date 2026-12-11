@@ -4,7 +4,10 @@
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import { Footer, Header, SkipLink } from '@lilydesignsystem/svelte-headless';
-	import PickerBar from '@lilydesignsystem/svelte-picker-bar';
+	import PickerBar, { DEFAULT_THEMES } from '@lilydesignsystem/svelte-picker-bar';
+	// The picker menus' option lists are left empty while prerendering: written
+	// into every page they bloat the build past GitHub Pages' 1 GB limit.
+	import { browser } from '$app/env';
 	import { DEFAULT_LOCALE, LOCALE_STORAGE_KEY, localeLabel } from '#lib/locales.js';
 	import { ui } from '#lib/i18n.js';
 
@@ -181,12 +184,13 @@
 				share: t.pickerShare
 			}}
 			themesUrl={resolve('assets/themes/')}
+			themes={browser ? DEFAULT_THEMES : []}
 			themeProps={{
 				defaultValue: 'light',
 				detectFromSystem: true,
 				storageKey: 'digital-health-metrics.theme'
 			}}
-			locales={locales}
+			locales={browser ? locales : []}
 			localeProps={{
 				value: locale ?? '',
 				defaultValue: DEFAULT_LOCALE,
