@@ -152,7 +152,8 @@ export const LOCALE_LABELS = {
 	'ta-in': 'தமிழ் - இந்தியா',
 	'te-in': 'తెలుగు - భారతదేశం',
 	'tl-ph': 'Tagalog - Pilipinas',
-	'wuu-cn': '吴语 - 中国'
+	'wuu-cn': '吴语 - 中国',
+	'yue-hk': '粵語 - 香港'
 };
 
 export const DEFAULT_LOCALE = 'en-gb';

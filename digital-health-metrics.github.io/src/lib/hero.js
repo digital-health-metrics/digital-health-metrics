@@ -572,6 +572,10 @@ export const HERO = {
  "wuu-cn": {
   "tagline": "数字健康指标个定义、实例搭常见误区。",
   "translations": "翻译："
+ },
+ "yue-hk": {
+  "tagline": "數碼健康指標嘅定義、示例同陷阱。",
+  "translations": "翻譯："
  }
 };
 
@@ -719,5 +723,6 @@ export const ENDONYMS = {
  "ta-in": "தமிழ் (இந்தியா)",
  "te-in": "తెలుగు (భారతదేశం)",
  "tl-ph": "Tagalog (Pilipinas)",
- "wuu-cn": "吴语（中国）"
+ "wuu-cn": "吴语（中国）",
+ "yue-hk": "粵語（香港）"
 };

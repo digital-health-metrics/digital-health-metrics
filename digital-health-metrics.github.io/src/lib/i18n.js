@@ -3795,6 +3795,7 @@ const TRANSLATIONS = {
 	'wuu-001': chrome_wuu,
 	'wuu-cn': chrome_wuu,
 	'yue-001': chrome_yue,
+	'yue-hk': chrome_yue,
 	'bh-001': chrome_bh,
 	'bho-001': chrome_bh,
 	'bho-in': chrome_bh,

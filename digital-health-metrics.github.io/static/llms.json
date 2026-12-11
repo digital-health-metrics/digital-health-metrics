@@ -862,6 +862,12 @@
       "label": "吴语 - 中国",
       "url": "https://digital-health-metrics.github.io/wuu-cn/",
       "direction": "ltr"
+    },
+    {
+      "code": "yue-hk",
+      "label": "粵語 - 香港",
+      "url": "https://digital-health-metrics.github.io/yue-hk/",
+      "direction": "ltr"
     }
   ],
   "parts": [
