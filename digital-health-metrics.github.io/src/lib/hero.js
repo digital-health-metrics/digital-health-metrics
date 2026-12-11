@@ -524,6 +524,14 @@ export const HERO = {
  "et-ee": {
   "tagline": "Digitervishoiu mõõdikute definitsioonid, näited ja lõksud.",
   "translations": "Tõlked: "
+ },
+ "bho-in": {
+  "tagline": "डिजिटल स्वास्थ्य मीट्रिक के परिभाषा, उदाहरण, आ आम गलती।",
+  "translations": "अनुवाद: "
+ },
+ "bho-001": {
+  "tagline": "डिजिटल स्वास्थ्य मीट्रिक के परिभाषा, उदाहरण, आ आम गलती।",
+  "translations": "अनुवाद: "
  }
 };
 
@@ -659,5 +667,7 @@ export const ENDONYMS = {
  "jv-001": "Basa Jawa",
  "km-001": "ភាសាខ្មែរ",
  "km-kh": "ភាសាខ្មែរ - កម្ពុជា",
- "pa-001": "ਪੰਜਾਬੀ"
+ "pa-001": "ਪੰਜਾਬੀ",
+ "bho-in": "भोजपुरी (भारत)",
+ "bho-001": "भोजपुरी"
 };

@@ -140,7 +140,9 @@ export const LOCALE_LABELS = {
 	'jv-001': 'Basa Jawa',
 	'km-001': 'ភាសាខ្មែរ',
 	'km-kh': 'ភាសាខ្មែរ - កម្ពុជា',
-	'pa-001': 'ਪੰਜਾਬੀ'
+	'pa-001': 'ਪੰਜਾਬੀ',
+	'bho-in': 'भोजपुरी - भारत',
+	'bho-001': 'भोजपुरी'
 };
 
 export const DEFAULT_LOCALE = 'en-gb';

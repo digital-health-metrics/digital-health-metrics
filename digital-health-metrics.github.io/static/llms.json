@@ -790,6 +790,18 @@
       "label": "ਪੰਜਾਬੀ",
       "url": "https://digital-health-metrics.github.io/pa-001/",
       "direction": "ltr"
+    },
+    {
+      "code": "bho-in",
+      "label": "भोजपुरी - भारत",
+      "url": "https://digital-health-metrics.github.io/bho-in/",
+      "direction": "ltr"
+    },
+    {
+      "code": "bho-001",
+      "label": "भोजपुरी",
+      "url": "https://digital-health-metrics.github.io/bho-001/",
+      "direction": "ltr"
     }
   ],
   "parts": [
