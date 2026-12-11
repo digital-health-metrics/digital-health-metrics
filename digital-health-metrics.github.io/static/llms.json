@@ -832,6 +832,12 @@
       "label": "मराठी - भारत",
       "url": "https://digital-health-metrics.github.io/mr-in/",
       "direction": "ltr"
+    },
+    {
+      "code": "pcm-ng",
+      "label": "Naijá - Naijiria",
+      "url": "https://digital-health-metrics.github.io/pcm-ng/",
+      "direction": "ltr"
     }
   ],
   "parts": [

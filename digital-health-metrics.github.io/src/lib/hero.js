@@ -552,6 +552,10 @@ export const HERO = {
  "mr-in": {
   "tagline": "डिजिटल आरोग्य मेट्रिक व्याख्या, उदाहरणे आणि सामान्य चुका.",
   "translations": "भाषांतरे: "
+ },
+ "pcm-ng": {
+  "tagline": "Definition, example, and pitfalls of digital health metric.",
+  "translations": "Translations: "
  }
 };
 
@@ -694,5 +698,6 @@ export const ENDONYMS = {
  "gu-in": "ગુજરાતી (ભારત)",
  "ha-ng": "Hausa (Najeriya)",
  "kn-in": "ಕನ್ನಡ (ಭಾರತ)",
- "mr-in": "मराठी (भारत)"
+ "mr-in": "मराठी (भारत)",
+ "pcm-ng": "Naijá (Naijiria)"
 };

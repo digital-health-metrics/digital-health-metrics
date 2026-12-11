@@ -3781,6 +3781,7 @@ const TRANSLATIONS = {
 	'ms-001': chrome_ms,
 	'mt-001': chrome_mt,
 	'pcm-001': chrome_pcm,
+	'pcm-ng': chrome_pcm,
 	'ro-001': chrome_ro,
 	'sco-001': chrome_sco,
 	'sk-001': chrome_sk,
