@@ -62,7 +62,7 @@ A small number of topics document a multi-dimensional evaluation framework (e.g.
 
 ## 4. Locales
 
-Sixty-five locale directories under `locales/` — one internal authoring locale and sixty-four published ones:
+One hundred and forty-three locale directories under `locales/` — one internal authoring locale and one hundred and forty-two published ones:
 
 - `en-gb-oxendict` — the hand-authored canonical source. All new topics are drafted here first.
 - `en-001`, `en-gb`, `en-us` — mechanically derived from `en-gb-oxendict` by `tools/localize.py`. Never hand-edited.
@@ -74,7 +74,7 @@ Sixty-five locale directories under `locales/` — one internal authoring locale
 - Welsh (`cy-001`, `cy-gb`) terminology follows the Welsh Government's TermCymru term bank; the book's recurring terms and the chosen renderings are in `tools/cy-glossary.tsv`.
 - `ar-eg`, `hi-in`, `es-es`, `pt-pt`, `ru-ru`, `fr-fr`, `cy-gb`, `et-ee`, `th-th`, `vi-vn`, `bho-in`, `bho-001`, `fa-ir`, `gu-in`, `ha-ng`, `kn-in`, `mr-in`, `pcm-ng`, `ta-in`, `te-in`, `tl-ph`, `wuu-cn`, `yue-hk` — country-specific variants of a language already published as an international `-001` locale. These intentionally reuse that locale's translated text byte-for-byte rather than being retranslated: for this book's formal, technical register, regional differences within a language aren't expected to change the wording. If that assumption ever proves wrong for a specific topic, diverge that locale's file directly rather than trying to keep it mechanically in sync with its `-001` sibling. `pt-br`, `fr-ca` and `es-mx` are the exception: each is a hand-adapted regional variant of `pt-001`, `fr-001` and `es-001` (own vocabulary, own slugs, same `.locale-peer-id`s), not a byte copy.
 
-`en-gb-oxendict` is an internal authoring locale: it is never published by the website (see `digital-health-metrics.github.io/src/lib/locales.js` and `scripts/sync-content.mjs`, both of which enumerate the fifty-three public locales explicitly rather than discovering them from `locales/`). Full detail, including the slug and locale-picker rules, lives in `spec/locales-for-global-sharing-with-svelte/`.
+`en-gb-oxendict` is an internal authoring locale: it is never published by the website (see `digital-health-metrics.github.io/src/lib/locales.js` and `scripts/sync-content.mjs`, both of which enumerate the one hundred and forty-two public locales explicitly rather than discovering them from `locales/`). Full detail, including the slug and locale-picker rules, lives in `spec/locales-for-global-sharing-with-svelte/`.
 
 ### Locale directory names
 
