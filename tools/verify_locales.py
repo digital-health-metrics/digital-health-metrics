@@ -44,6 +44,7 @@ VARIANTS = {
     "fa-ir": "fa-001",
     "gu-in": "gu-001",
     "ha-ng": "ha-001",
+    "kn-in": "kn-001",
 }
 # Titles that are only an acronym or a proper name: the slug may equal English.
 SLUG_MAY_EQUAL_ENGLISH = {"iso-ts-82304-2", "re-aim-framework"}

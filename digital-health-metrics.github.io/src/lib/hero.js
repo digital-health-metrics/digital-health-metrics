@@ -544,6 +544,10 @@ export const HERO = {
  "ha-ng": {
   "tagline": "Ma'anonin ma'aunin lafiyar dijital, misalai, da kura-kurai.",
   "translations": "Fassarori: "
+ },
+ "kn-in": {
+  "tagline": "ಡಿಜಿಟಲ್ ಆರೋಗ್ಯ ಮಾಪನ ವ್ಯಾಖ್ಯಾನಗಳು, ಉದಾಹರಣೆಗಳು ಮತ್ತು ಎಡವಟ್ಟುಗಳು.",
+  "translations": "ಅನುವಾದಗಳು: "
  }
 };
 
@@ -684,5 +688,6 @@ export const ENDONYMS = {
  "bho-001": "भोजपुरी",
  "fa-ir": "فارسی (ایران)",
  "gu-in": "ગુજરાતી (ભારત)",
- "ha-ng": "Hausa (Najeriya)"
+ "ha-ng": "Hausa (Najeriya)",
+ "kn-in": "ಕನ್ನಡ (ಭಾರತ)"
 };

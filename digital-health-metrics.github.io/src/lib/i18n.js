@@ -3770,6 +3770,7 @@ const TRANSLATIONS = {
 	'nl-be': nl,
 	'et-ee': et,
 	'kn-001': chrome_kn,
+	'kn-in': chrome_kn,
 	'kw-001': chrome_kw,
 	'lb-001': chrome_lb,
 	'lo-001': chrome_lo,

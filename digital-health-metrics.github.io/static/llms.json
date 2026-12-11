@@ -820,6 +820,12 @@
       "label": "Hausa - Najeriya",
       "url": "https://digital-health-metrics.github.io/ha-ng/",
       "direction": "ltr"
+    },
+    {
+      "code": "kn-in",
+      "label": "ಕನ್ನಡ - ಭಾರತ",
+      "url": "https://digital-health-metrics.github.io/kn-in/",
+      "direction": "ltr"
     }
   ],
   "parts": [

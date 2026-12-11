@@ -145,7 +145,8 @@ export const LOCALE_LABELS = {
 	'bho-001': 'भोजपुरी',
 	'fa-ir': 'فارسی - ایران',
 	'gu-in': 'ગુજરાતી - ભારત',
-	'ha-ng': 'Hausa - Najeriya'
+	'ha-ng': 'Hausa - Najeriya',
+	'kn-in': 'ಕನ್ನಡ - ಭಾರತ'
 };
 
 export const DEFAULT_LOCALE = 'en-gb';
