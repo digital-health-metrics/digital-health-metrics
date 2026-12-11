@@ -107,7 +107,6 @@ export const LOCALE_LABELS = {
 	'tl-001': 'Tagalog',
 	'wuu-001': '吴语',
 	'yue-001': '粵語',
-	'bh-001': 'भोजपुरी',
 	'nb-001': 'Norsk bokmål',
 	'nb-no': 'Norsk bokmål - Norge',
 	'pl-001': 'Polski',

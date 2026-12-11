@@ -349,10 +349,6 @@ export const HERO = {
   "tagline": "數碼健康指標嘅定義、示例同陷阱。",
   "translations": "翻譯："
  },
- "bh-001": {
-  "tagline": "डिजिटल स्वास्थ्य मीट्रिक के परिभाषा, उदाहरण, आ आम गलती।",
-  "translations": "अनुवाद: "
- },
  "bg-001": {
   "tagline": "Дефиниции на показатели за цифровото здраве, примери и клопки.",
   "translations": "Преводи: "
@@ -678,7 +674,6 @@ export const ENDONYMS = {
  "tl-001": "Tagalog",
  "wuu-001": "吴语",
  "yue-001": "粵語",
- "bh-001": "भोजपुरी",
  "nb-001": "Norsk bokmål",
  "nb-no": "Norsk bokmål - Norge",
  "pl-001": "Polski",

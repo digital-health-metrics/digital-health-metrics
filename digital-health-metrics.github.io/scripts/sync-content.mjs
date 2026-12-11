@@ -116,7 +116,6 @@ const PUBLIC_LOCALES = [
 	'tl-001',
 	'wuu-001',
 	'yue-001',
-	'bh-001',
 	'nb-001',
 	'nb-no',
 	'pl-001',

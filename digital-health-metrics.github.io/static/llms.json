@@ -588,12 +588,6 @@
       "direction": "ltr"
     },
     {
-      "code": "bh-001",
-      "label": "भोजपुरी",
-      "url": "https://digital-health-metrics.github.io/bh-001/",
-      "direction": "ltr"
-    },
-    {
       "code": "nb-001",
       "label": "Norsk bokmål",
       "url": "https://digital-health-metrics.github.io/nb-001/",
