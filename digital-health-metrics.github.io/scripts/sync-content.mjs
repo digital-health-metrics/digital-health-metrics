@@ -66,7 +66,6 @@ const PUBLIC_LOCALES = [
 	'pl-pl',
 	'vi-001',
 	'vi-vn',
-	'et-et',
 	'th-th',
 	'et-001',
 	'th-001',

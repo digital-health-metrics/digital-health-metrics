@@ -3725,7 +3725,6 @@ const TRANSLATIONS = {
 	'vi-001': vi,
 	'vi-vn': vi,
 	'et-001': et,
-	'et-et': et,
 	'th-001': th,
 	'th-th': th,
 	'tr-tr': tr,

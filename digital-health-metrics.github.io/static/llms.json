@@ -294,12 +294,6 @@
       "direction": "ltr"
     },
     {
-      "code": "et-et",
-      "label": "Eesti - Eesti",
-      "url": "https://digital-health-metrics.github.io/et-et/",
-      "direction": "ltr"
-    },
-    {
       "code": "th-001",
       "label": "ไทย",
       "url": "https://digital-health-metrics.github.io/th-001/",
@@ -417,6 +411,384 @@
       "code": "sw-tz",
       "label": "Kiswahili - Tanzania",
       "url": "https://digital-health-metrics.github.io/sw-tz/",
+      "direction": "ltr"
+    },
+    {
+      "code": "kn-001",
+      "label": "ಕನ್ನಡ",
+      "url": "https://digital-health-metrics.github.io/kn-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "kw-001",
+      "label": "Kernewek",
+      "url": "https://digital-health-metrics.github.io/kw-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "kw-gb",
+      "label": "Kernewek - Breten Veur",
+      "url": "https://digital-health-metrics.github.io/kw-gb/",
+      "direction": "ltr"
+    },
+    {
+      "code": "lb-001",
+      "label": "Lëtzebuergesch",
+      "url": "https://digital-health-metrics.github.io/lb-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "lb-lu",
+      "label": "Lëtzebuergesch - Lëtzebuerg",
+      "url": "https://digital-health-metrics.github.io/lb-lu/",
+      "direction": "ltr"
+    },
+    {
+      "code": "lo-001",
+      "label": "ລາວ",
+      "url": "https://digital-health-metrics.github.io/lo-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "lo-la",
+      "label": "ລາວ - ສປປ ລາວ",
+      "url": "https://digital-health-metrics.github.io/lo-la/",
+      "direction": "ltr"
+    },
+    {
+      "code": "lt-001",
+      "label": "Lietuvių",
+      "url": "https://digital-health-metrics.github.io/lt-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "lt-lt",
+      "label": "Lietuvių - Lietuva",
+      "url": "https://digital-health-metrics.github.io/lt-lt/",
+      "direction": "ltr"
+    },
+    {
+      "code": "lv-001",
+      "label": "Latviešu",
+      "url": "https://digital-health-metrics.github.io/lv-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "lv-lv",
+      "label": "Latviešu - Latvija",
+      "url": "https://digital-health-metrics.github.io/lv-lv/",
+      "direction": "ltr"
+    },
+    {
+      "code": "mr-001",
+      "label": "मराठी",
+      "url": "https://digital-health-metrics.github.io/mr-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "ms-001",
+      "label": "Bahasa Melayu",
+      "url": "https://digital-health-metrics.github.io/ms-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "mt-001",
+      "label": "Malti",
+      "url": "https://digital-health-metrics.github.io/mt-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "mt-mt",
+      "label": "Malti - Malta",
+      "url": "https://digital-health-metrics.github.io/mt-mt/",
+      "direction": "ltr"
+    },
+    {
+      "code": "pcm-001",
+      "label": "Naijá",
+      "url": "https://digital-health-metrics.github.io/pcm-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "ro-001",
+      "label": "Română",
+      "url": "https://digital-health-metrics.github.io/ro-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "ro-ro",
+      "label": "Română - România",
+      "url": "https://digital-health-metrics.github.io/ro-ro/",
+      "direction": "ltr"
+    },
+    {
+      "code": "sco-001",
+      "label": "Scots",
+      "url": "https://digital-health-metrics.github.io/sco-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "sco-gb",
+      "label": "Scots - Unitit Kinrick",
+      "url": "https://digital-health-metrics.github.io/sco-gb/",
+      "direction": "ltr"
+    },
+    {
+      "code": "sk-001",
+      "label": "Slovenčina",
+      "url": "https://digital-health-metrics.github.io/sk-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "sk-sk",
+      "label": "Slovenčina - Slovensko",
+      "url": "https://digital-health-metrics.github.io/sk-sk/",
+      "direction": "ltr"
+    },
+    {
+      "code": "sl-001",
+      "label": "Slovenščina",
+      "url": "https://digital-health-metrics.github.io/sl-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "sl-si",
+      "label": "Slovenščina - Slovenija",
+      "url": "https://digital-health-metrics.github.io/sl-si/",
+      "direction": "ltr"
+    },
+    {
+      "code": "ta-001",
+      "label": "தமிழ்",
+      "url": "https://digital-health-metrics.github.io/ta-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "te-001",
+      "label": "తెలుగు",
+      "url": "https://digital-health-metrics.github.io/te-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "tl-001",
+      "label": "Tagalog",
+      "url": "https://digital-health-metrics.github.io/tl-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "wuu-001",
+      "label": "吴语",
+      "url": "https://digital-health-metrics.github.io/wuu-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "yue-001",
+      "label": "粵語",
+      "url": "https://digital-health-metrics.github.io/yue-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "bh-001",
+      "label": "भोजपुरी",
+      "url": "https://digital-health-metrics.github.io/bh-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "nb-001",
+      "label": "Norsk bokmål",
+      "url": "https://digital-health-metrics.github.io/nb-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "nb-no",
+      "label": "Norsk bokmål - Norge",
+      "url": "https://digital-health-metrics.github.io/nb-no/",
+      "direction": "ltr"
+    },
+    {
+      "code": "pl-001",
+      "label": "Polski",
+      "url": "https://digital-health-metrics.github.io/pl-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "uk-001",
+      "label": "Українська",
+      "url": "https://digital-health-metrics.github.io/uk-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "fr-be",
+      "label": "Français - Belgique",
+      "url": "https://digital-health-metrics.github.io/fr-be/",
+      "direction": "ltr"
+    },
+    {
+      "code": "fr-lu",
+      "label": "Français - Luxembourg",
+      "url": "https://digital-health-metrics.github.io/fr-lu/",
+      "direction": "ltr"
+    },
+    {
+      "code": "nl-be",
+      "label": "Nederlands - België",
+      "url": "https://digital-health-metrics.github.io/nl-be/",
+      "direction": "ltr"
+    },
+    {
+      "code": "bg-001",
+      "label": "Български",
+      "url": "https://digital-health-metrics.github.io/bg-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "bg-bg",
+      "label": "Български - България",
+      "url": "https://digital-health-metrics.github.io/bg-bg/",
+      "direction": "ltr"
+    },
+    {
+      "code": "cs-001",
+      "label": "Čeština",
+      "url": "https://digital-health-metrics.github.io/cs-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "cs-cz",
+      "label": "Čeština - Česko",
+      "url": "https://digital-health-metrics.github.io/cs-cz/",
+      "direction": "ltr"
+    },
+    {
+      "code": "el-001",
+      "label": "Ελληνικά",
+      "url": "https://digital-health-metrics.github.io/el-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "el-gr",
+      "label": "Ελληνικά - Ελλάδα",
+      "url": "https://digital-health-metrics.github.io/el-gr/",
+      "direction": "ltr"
+    },
+    {
+      "code": "el-cy",
+      "label": "Ελληνικά - Κύπρος",
+      "url": "https://digital-health-metrics.github.io/el-cy/",
+      "direction": "ltr"
+    },
+    {
+      "code": "eu-001",
+      "label": "Euskara",
+      "url": "https://digital-health-metrics.github.io/eu-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "eu-es",
+      "label": "Euskara - Espainia",
+      "url": "https://digital-health-metrics.github.io/eu-es/",
+      "direction": "ltr"
+    },
+    {
+      "code": "et-ee",
+      "label": "Eesti - Eesti",
+      "url": "https://digital-health-metrics.github.io/et-ee/",
+      "direction": "ltr"
+    },
+    {
+      "code": "fa-001",
+      "label": "فارسی",
+      "url": "https://digital-health-metrics.github.io/fa-001/",
+      "direction": "rtl"
+    },
+    {
+      "code": "ga-001",
+      "label": "Gaeilge",
+      "url": "https://digital-health-metrics.github.io/ga-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "ga-ie",
+      "label": "Gaeilge - Éire",
+      "url": "https://digital-health-metrics.github.io/ga-ie/",
+      "direction": "ltr"
+    },
+    {
+      "code": "gd-001",
+      "label": "Gàidhlig",
+      "url": "https://digital-health-metrics.github.io/gd-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "gd-gb",
+      "label": "Gàidhlig - Rìoghachd Aonaichte",
+      "url": "https://digital-health-metrics.github.io/gd-gb/",
+      "direction": "ltr"
+    },
+    {
+      "code": "gu-001",
+      "label": "ગુજરાતી",
+      "url": "https://digital-health-metrics.github.io/gu-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "ha-001",
+      "label": "Hausa",
+      "url": "https://digital-health-metrics.github.io/ha-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "he-001",
+      "label": "עברית",
+      "url": "https://digital-health-metrics.github.io/he-001/",
+      "direction": "rtl"
+    },
+    {
+      "code": "hr-001",
+      "label": "Hrvatski",
+      "url": "https://digital-health-metrics.github.io/hr-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "hr-hr",
+      "label": "Hrvatski - Hrvatska",
+      "url": "https://digital-health-metrics.github.io/hr-hr/",
+      "direction": "ltr"
+    },
+    {
+      "code": "hu-001",
+      "label": "Magyar",
+      "url": "https://digital-health-metrics.github.io/hu-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "hu-hu",
+      "label": "Magyar - Magyarország",
+      "url": "https://digital-health-metrics.github.io/hu-hu/",
+      "direction": "ltr"
+    },
+    {
+      "code": "jv-001",
+      "label": "Basa Jawa",
+      "url": "https://digital-health-metrics.github.io/jv-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "km-001",
+      "label": "ភាសាខ្មែរ",
+      "url": "https://digital-health-metrics.github.io/km-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "km-kh",
+      "label": "ភាសាខ្មែរ - កម្ពុជា",
+      "url": "https://digital-health-metrics.github.io/km-kh/",
+      "direction": "ltr"
+    },
+    {
+      "code": "pa-001",
+      "label": "ਪੰਜਾਬੀ",
+      "url": "https://digital-health-metrics.github.io/pa-001/",
       "direction": "ltr"
     }
   ],

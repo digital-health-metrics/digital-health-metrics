@@ -89,10 +89,6 @@ export const HERO = {
   "tagline": "Digitervishoiu mõõdikute definitsioonid, näited ja lõksud.",
   "translations": "Tõlked: "
  },
- "et-et": {
-  "tagline": "Digitervishoiu mõõdikute definitsioonid, näited ja lõksud.",
-  "translations": "Tõlked: "
- },
  "fi-001": {
   "tagline": "Digitaalisen terveyden mittareiden määritelmät, esimerkit ja sudenkuopat.",
   "translations": "Käännökset: "
@@ -555,7 +551,6 @@ export const ENDONYMS = {
  "es-es": "Español (España)",
  "es-mx": "Español (México)",
  "et-001": "Eesti",
- "et-et": "Eesti (Eesti)",
  "fi-001": "Suomi",
  "fi-fi": "Suomi (Suomi)",
  "fr-001": "Français",
