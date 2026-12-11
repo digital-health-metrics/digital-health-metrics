@@ -568,6 +568,10 @@ export const HERO = {
  "tl-ph": {
   "tagline": "Mga depinisyon ng sukatan sa digital health, mga halimbawa, at mga patibong.",
   "translations": "Mga salin: "
+ },
+ "wuu-cn": {
+  "tagline": "数字健康指标个定义、实例搭常见误区。",
+  "translations": "翻译："
  }
 };
 
@@ -714,5 +718,6 @@ export const ENDONYMS = {
  "pcm-ng": "Naijá (Naijiria)",
  "ta-in": "தமிழ் (இந்தியா)",
  "te-in": "తెలుగు (భారతదేశం)",
- "tl-ph": "Tagalog (Pilipinas)"
+ "tl-ph": "Tagalog (Pilipinas)",
+ "wuu-cn": "吴语（中国）"
 };

@@ -856,6 +856,12 @@
       "label": "Tagalog - Pilipinas",
       "url": "https://digital-health-metrics.github.io/tl-ph/",
       "direction": "ltr"
+    },
+    {
+      "code": "wuu-cn",
+      "label": "吴语 - 中国",
+      "url": "https://digital-health-metrics.github.io/wuu-cn/",
+      "direction": "ltr"
     }
   ],
   "parts": [

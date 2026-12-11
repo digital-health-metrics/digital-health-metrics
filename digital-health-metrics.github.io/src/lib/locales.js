@@ -151,7 +151,8 @@ export const LOCALE_LABELS = {
 	'pcm-ng': 'Naijá - Naijiria',
 	'ta-in': 'தமிழ் - இந்தியா',
 	'te-in': 'తెలుగు - భారతదేశం',
-	'tl-ph': 'Tagalog - Pilipinas'
+	'tl-ph': 'Tagalog - Pilipinas',
+	'wuu-cn': '吴语 - 中国'
 };
 
 export const DEFAULT_LOCALE = 'en-gb';
