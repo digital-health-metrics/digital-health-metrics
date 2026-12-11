@@ -3802,6 +3802,7 @@ const TRANSLATIONS = {
 	'gu-001': chrome_gu,
 	'gu-in': chrome_gu,
 	'ha-001': chrome_ha,
+	'ha-ng': chrome_ha,
 	'he-001': chrome_he,
 	'hr-001': chrome_hr,
 	'hu-001': chrome_hu,

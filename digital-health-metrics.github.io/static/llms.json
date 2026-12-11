@@ -814,6 +814,12 @@
       "label": "ગુજરાતી - ભારત",
       "url": "https://digital-health-metrics.github.io/gu-in/",
       "direction": "ltr"
+    },
+    {
+      "code": "ha-ng",
+      "label": "Hausa - Najeriya",
+      "url": "https://digital-health-metrics.github.io/ha-ng/",
+      "direction": "ltr"
     }
   ],
   "parts": [

@@ -153,7 +153,8 @@ const PUBLIC_LOCALES = [
 	'bho-in',
 	'bho-001',
 	'fa-ir',
-	'gu-in'
+	'gu-in',
+	'ha-ng'
 ];
 
 import { cp, mkdir, rm, readdir, readFile, writeFile } from 'node:fs/promises';

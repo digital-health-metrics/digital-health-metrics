@@ -540,6 +540,10 @@ export const HERO = {
  "gu-in": {
   "tagline": "ડિજિટલ હેલ્થ મેટ્રિકની વ્યાખ્યાઓ, ઉદાહરણો અને સામાન્ય ભૂલો.",
   "translations": "અનુવાદો: "
+ },
+ "ha-ng": {
+  "tagline": "Ma'anonin ma'aunin lafiyar dijital, misalai, da kura-kurai.",
+  "translations": "Fassarori: "
  }
 };
 
@@ -679,5 +683,6 @@ export const ENDONYMS = {
  "bho-in": "भोजपुरी (भारत)",
  "bho-001": "भोजपुरी",
  "fa-ir": "فارسی (ایران)",
- "gu-in": "ગુજરાતી (ભારત)"
+ "gu-in": "ગુજરાતી (ભારત)",
+ "ha-ng": "Hausa (Najeriya)"
 };
