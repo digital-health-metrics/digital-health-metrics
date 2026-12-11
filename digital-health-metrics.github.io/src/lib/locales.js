@@ -143,7 +143,8 @@ export const LOCALE_LABELS = {
 	'pa-001': 'ਪੰਜਾਬੀ',
 	'bho-in': 'भोजपुरी - भारत',
 	'bho-001': 'भोजपुरी',
-	'fa-ir': 'فارسی - ایران'
+	'fa-ir': 'فارسی - ایران',
+	'gu-in': 'ગુજરાતી - ભારત'
 };
 
 export const DEFAULT_LOCALE = 'en-gb';

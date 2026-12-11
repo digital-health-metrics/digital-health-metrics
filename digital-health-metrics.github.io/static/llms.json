@@ -808,6 +808,12 @@
       "label": "فارسی - ایران",
       "url": "https://digital-health-metrics.github.io/fa-ir/",
       "direction": "rtl"
+    },
+    {
+      "code": "gu-in",
+      "label": "ગુજરાતી - ભારત",
+      "url": "https://digital-health-metrics.github.io/gu-in/",
+      "direction": "ltr"
     }
   ],
   "parts": [
