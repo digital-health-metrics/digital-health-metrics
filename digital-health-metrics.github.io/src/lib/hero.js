@@ -556,6 +556,10 @@ export const HERO = {
  "pcm-ng": {
   "tagline": "Definition, example, and pitfalls of digital health metric.",
   "translations": "Translations: "
+ },
+ "ta-in": {
+  "tagline": "டிஜிட்டல் சுகாதார அளவீட்டு வரையறைகள், எடுத்துக்காட்டுகள், பொதுவான தவறுகள்.",
+  "translations": "மொழிபெயர்ப்புகள்: "
  }
 };
 
@@ -699,5 +703,6 @@ export const ENDONYMS = {
  "ha-ng": "Hausa (Najeriya)",
  "kn-in": "ಕನ್ನಡ (ಭಾರತ)",
  "mr-in": "मराठी (भारत)",
- "pcm-ng": "Naijá (Naijiria)"
+ "pcm-ng": "Naijá (Naijiria)",
+ "ta-in": "தமிழ் (இந்தியா)"
 };

@@ -838,6 +838,12 @@
       "label": "Naijá - Naijiria",
       "url": "https://digital-health-metrics.github.io/pcm-ng/",
       "direction": "ltr"
+    },
+    {
+      "code": "ta-in",
+      "label": "தமிழ் - இந்தியா",
+      "url": "https://digital-health-metrics.github.io/ta-in/",
+      "direction": "ltr"
     }
   ],
   "parts": [

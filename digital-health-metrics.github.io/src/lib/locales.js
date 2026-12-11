@@ -148,7 +148,8 @@ export const LOCALE_LABELS = {
 	'ha-ng': 'Hausa - Najeriya',
 	'kn-in': 'ಕನ್ನಡ - ಭಾರತ',
 	'mr-in': 'मराठी - भारत',
-	'pcm-ng': 'Naijá - Naijiria'
+	'pcm-ng': 'Naijá - Naijiria',
+	'ta-in': 'தமிழ் - இந்தியா'
 };
 
 export const DEFAULT_LOCALE = 'en-gb';

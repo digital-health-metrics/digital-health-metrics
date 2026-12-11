@@ -3787,6 +3787,7 @@ const TRANSLATIONS = {
 	'sk-001': chrome_sk,
 	'sl-001': chrome_sl,
 	'ta-001': chrome_ta,
+	'ta-in': chrome_ta,
 	'te-001': chrome_te,
 	'tl-001': chrome_tl,
 	'wuu-001': chrome_wuu,
