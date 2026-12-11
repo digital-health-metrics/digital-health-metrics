@@ -802,6 +802,12 @@
       "label": "भोजपुरी",
       "url": "https://digital-health-metrics.github.io/bho-001/",
       "direction": "ltr"
+    },
+    {
+      "code": "fa-ir",
+      "label": "فارسی - ایران",
+      "url": "https://digital-health-metrics.github.io/fa-ir/",
+      "direction": "rtl"
     }
   ],
   "parts": [

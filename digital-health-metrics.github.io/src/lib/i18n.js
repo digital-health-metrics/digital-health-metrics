@@ -3796,6 +3796,7 @@ const TRANSLATIONS = {
 	'el-001': chrome_el,
 	'eu-001': chrome_eu,
 	'fa-001': chrome_fa,
+	'fa-ir': chrome_fa,
 	'ga-001': chrome_ga,
 	'gd-001': chrome_gd,
 	'gu-001': chrome_gu,

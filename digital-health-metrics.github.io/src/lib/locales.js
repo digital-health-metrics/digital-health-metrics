@@ -142,7 +142,8 @@ export const LOCALE_LABELS = {
 	'km-kh': 'ភាសាខ្មែរ - កម្ពុជា',
 	'pa-001': 'ਪੰਜਾਬੀ',
 	'bho-in': 'भोजपुरी - भारत',
-	'bho-001': 'भोजपुरी'
+	'bho-001': 'भोजपुरी',
+	'fa-ir': 'فارسی - ایران'
 };
 
 export const DEFAULT_LOCALE = 'en-gb';
@@ -154,7 +155,7 @@ export const DEFAULT_LOCALE = 'en-gb';
  * padding-inline-start, etc.), so it flips correctly once `dir` is actually
  * set; nothing else needs to change per RTL locale.
  */
-export const RTL_LOCALES = new Set(['ar-001', 'ar-eg', 'ar-dz', 'ur-pk', 'ur-001', 'fa-001', 'he-001']);
+export const RTL_LOCALES = new Set(['ar-001', 'ar-eg', 'ar-dz', 'ur-pk', 'ur-001', 'fa-001', 'he-001', 'fa-ir']);
 
 export function localeLabel(code) {
 	return LOCALE_LABELS[code] ?? code;
