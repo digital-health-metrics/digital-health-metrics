@@ -844,6 +844,12 @@
       "label": "தமிழ் - இந்தியா",
       "url": "https://digital-health-metrics.github.io/ta-in/",
       "direction": "ltr"
+    },
+    {
+      "code": "te-in",
+      "label": "తెలుగు - భారతదేశం",
+      "url": "https://digital-health-metrics.github.io/te-in/",
+      "direction": "ltr"
     }
   ],
   "parts": [
