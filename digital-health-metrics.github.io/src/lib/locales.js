@@ -150,7 +150,8 @@ export const LOCALE_LABELS = {
 	'mr-in': 'मराठी - भारत',
 	'pcm-ng': 'Naijá - Naijiria',
 	'ta-in': 'தமிழ் - இந்தியா',
-	'te-in': 'తెలుగు - భారతదేశం'
+	'te-in': 'తెలుగు - భారతదేశం',
+	'tl-ph': 'Tagalog - Pilipinas'
 };
 
 export const DEFAULT_LOCALE = 'en-gb';

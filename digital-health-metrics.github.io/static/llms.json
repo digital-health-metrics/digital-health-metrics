@@ -850,6 +850,12 @@
       "label": "తెలుగు - భారతదేశం",
       "url": "https://digital-health-metrics.github.io/te-in/",
       "direction": "ltr"
+    },
+    {
+      "code": "tl-ph",
+      "label": "Tagalog - Pilipinas",
+      "url": "https://digital-health-metrics.github.io/tl-ph/",
+      "direction": "ltr"
     }
   ],
   "parts": [

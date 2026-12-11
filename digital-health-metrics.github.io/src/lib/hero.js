@@ -564,6 +564,10 @@ export const HERO = {
  "te-in": {
   "tagline": "డిజిటల్ హెల్త్ మెట్రిక్ నిర్వచనాలు, ఉదాహరణలు, మరియు సాధారణ తప్పులు.",
   "translations": "అనువాదాలు: "
+ },
+ "tl-ph": {
+  "tagline": "Mga depinisyon ng sukatan sa digital health, mga halimbawa, at mga patibong.",
+  "translations": "Mga salin: "
  }
 };
 
@@ -709,5 +713,6 @@ export const ENDONYMS = {
  "mr-in": "मराठी (भारत)",
  "pcm-ng": "Naijá (Naijiria)",
  "ta-in": "தமிழ் (இந்தியா)",
- "te-in": "తెలుగు (భారతదేశం)"
+ "te-in": "తెలుగు (భారతదేశం)",
+ "tl-ph": "Tagalog (Pilipinas)"
 };
