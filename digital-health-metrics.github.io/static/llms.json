@@ -826,6 +826,12 @@
       "label": "ಕನ್ನಡ - ಭಾರತ",
       "url": "https://digital-health-metrics.github.io/kn-in/",
       "direction": "ltr"
+    },
+    {
+      "code": "mr-in",
+      "label": "मराठी - भारत",
+      "url": "https://digital-health-metrics.github.io/mr-in/",
+      "direction": "ltr"
     }
   ],
   "parts": [
