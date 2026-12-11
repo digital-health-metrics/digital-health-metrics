@@ -25,6 +25,33 @@ sha="$(git subtree split --prefix="$prefix" HEAD 2>/dev/null | tr '\r' '\n' | ta
 test -n "$sha" && git cat-file -e "${sha}^{commit}" \
     || { >&2 echo "Error: subtree split did not produce a commit."; exit 1; }
 
+## The site repo's main also carries merge commits ("Merge site history; ...")
+## that are not ancestors of a fresh split, so a plain push of the split can be
+## a non-fast-forward. Reconcile without forcing: if the remote tip is not an
+## ancestor of the split but its content is an older state of this folder (its
+## tree equals the tree of some commit in the split's history), push a merge
+## commit that has the split's tree and both histories as parents. Anything
+## else means the site repo holds edits that never came from here: stop.
+git fetch -q "$remote" main
+remote_tip="$(git rev-parse FETCH_HEAD)"
+if git merge-base --is-ancestor "$remote_tip" "$sha"; then
+    :
+elif git merge-base --is-ancestor "$sha" "$remote_tip"; then
+    echo "Site repo is already up to date ($remote_tip contains $sha)."
+    exit 0
+else
+    remote_tree="$(git rev-parse "${remote_tip}^{tree}")"
+    if test "$remote_tree" = "$(git rev-parse "${sha}^{tree}")"; then
+        echo "Site repo already has this content ($remote_tip)."
+        exit 0
+    fi
+    git log --format=%T "$sha" | grep -qx "$remote_tree" \
+        || { >&2 echo "Error: $remote main ($remote_tip) has content that did not come from this repo; reconcile by hand. Never force-push."; exit 1; }
+    sha="$(git commit-tree "${sha}^{tree}" -p "$remote_tip" -p "$sha" \
+        -m "Merge site history; publish $(git log -1 --format=%h HEAD)")"
+    echo "Remote history diverged; publishing merge commit $sha"
+fi
+
 echo "Publishing $sha to $remote (main)"
 ## shellcheck disable=SC2086
 git push $dry "$remote" "${sha}:refs/heads/main"

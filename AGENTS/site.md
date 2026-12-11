@@ -27,8 +27,10 @@ The site lives in its own repo (`digital-health-metrics/digital-health-metrics.g
 folder is a subtree of it. Pushing the monorepo does **not** deploy by itself. `bin/publish` splits the
 folder and pushes it to the site repo's `main`; `.github/workflows/publish-site.yml` does this
 automatically on pushes to `main` that touch the folder (needs the `SITE_DEPLOY_KEY` secret). Use
-`bin/publish --dry-run` to check first. Never force-push the site repo: the split is deterministic, so a
-non-fast-forward means the histories diverged and needs a human.
+`bin/publish --dry-run` to check first. Never force-push the site repo. The site repo's `main` also holds "Merge site history"
+commits, so a fresh split is not always a fast-forward; `bin/publish` then pushes a merge commit with the
+split's tree on top of the remote tip. It does this only when the remote content is an older state of
+this folder, and otherwise stops for a human.
 
 ## Verify
 
