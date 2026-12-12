@@ -1,4 +1,4 @@
-# Digital Health Metrics
+# Metriken fir digital Gesondheet
 
 E Referenzbuch mat Definitioune vu Kennzuele vun der digitaler Gesondheet: wat all Kennzuel bedeit, wéi si berechent gëtt, e Beispill, Datequellen a Virbehalter, a heefeg Fallen, organiséiert fir Leit, déi digital Gesondheetsprodukter a -servicer entwéckelen, bedreiwen an evaluéieren.
 
