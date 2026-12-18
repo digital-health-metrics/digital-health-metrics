@@ -11,6 +11,8 @@ Package manager: pnpm, inside `digital-health-metrics.github.io/`.
   rendered only when `links` and `labels.link` are passed). The old `overrides` for 0.1.x sub-pickers were
   removed; do not re-add pins below 0.2.0. 0.3.0 and `svelte-link-picker` 0.1.0 are in
   `minimumReleaseAgeExclude` because they were under a day old when adopted.
+- `svelte-headless` 0.23.0 is in `minimumReleaseAgeExclude` because it was under a day old when adopted (approved by the
+  maintainer, 2026-12-18).
 - The Lily theme CSS is vendored from the sibling Lily checkout: `pnpm run sync:lily` after Lily's themes change.
 - `minimumReleaseAgeExclude` in `pnpm-workspace.yaml` lists releases allowed despite the release-age
   gate; add to it only deliberately.

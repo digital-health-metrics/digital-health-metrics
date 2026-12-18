@@ -17,7 +17,8 @@ In global top header navigation area use:
 In Lily ThemePicker use:
 - all Lily default themes (not any application-specific custom themes)
 - sort themes alphabetically
-- sort UK & US themes at the end, after all the non-national themes
+- sort UK & US themes at the end, after all the non-national themes (picker-bar 0.9.0 and later sorts every theme into one A–Z list, so `src/routes/+layout.svelte` reorders them and passes `sortThemes: false`)
+- include "NHS Wales DHCW Light" and "NHS Wales DHCW Dark" (picker-bar 0.12.0 and later)
 
 In Lily SharePicker use:
   - Copy Link

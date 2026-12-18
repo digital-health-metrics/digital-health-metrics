@@ -88,6 +88,15 @@
 		{ id: 'mastodon', label: t.shareMastodonLabel, href: mastodonHref }
 	]);
 
+	// PickerBar's catalogue is one A–Z list by label; this site's spec puts the
+	// UK and US themes last, so reorder here and turn the picker's own sort off.
+	/** @param {string} slug */
+	const isUkOrUsTheme = (slug) => /^united-(kingdom|states)-/.test(slug);
+	const themes = [
+		...DEFAULT_THEMES.filter((slug) => !isUkOrUsTheme(slug)),
+		...DEFAULT_THEMES.filter(isUkOrUsTheme)
+	];
+
 	const path = $derived(page.url.pathname);
 
 	/** @param {string} href */
@@ -184,10 +193,11 @@
 				share: t.pickerShare
 			}}
 			themesUrl={resolve('assets/themes/')}
-			themes={browser ? DEFAULT_THEMES : []}
+			themes={browser ? themes : []}
 			themeProps={{
 				defaultValue: 'light',
 				detectFromSystem: true,
+				sortThemes: false,
 				storageKey: 'digital-health-metrics.theme'
 			}}
 			locales={browser ? locales : []}

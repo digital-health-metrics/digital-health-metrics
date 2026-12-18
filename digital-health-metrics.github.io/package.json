@@ -26,8 +26,8 @@
     "vite": "^8.4.1"
   },
   "dependencies": {
-    "@lilydesignsystem/svelte-headless": "^0.11.0",
-    "@lilydesignsystem/svelte-picker-bar": "^0.7.0",
+    "@lilydesignsystem/svelte-headless": "^0.23.0",
+    "@lilydesignsystem/svelte-picker-bar": "^0.12.0",
     "github-slugger": "^2.0.0",
     "marked": "^18.4.0"
   },
